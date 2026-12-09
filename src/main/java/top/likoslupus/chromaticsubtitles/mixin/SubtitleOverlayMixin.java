@@ -43,6 +43,9 @@ public class SubtitleOverlayMixin {
             SoundInstance sound,
             WeighedSoundEvents soundEvent,
             float range
+            //? if >=26.4 {
+            , boolean soundEngineLoaded
+            //?}
     ) {
         ((SubtitleColorAccess) subtitle).chromaticSubtitles$setColor(sound);
         original.call(subtitle, location);
@@ -62,6 +65,9 @@ public class SubtitleOverlayMixin {
             SoundInstance sound,
             WeighedSoundEvents soundEvent,
             float range
+            //? if >=26.4 {
+            , boolean soundEngineLoaded
+            //?}
     ) {
         if (subtitle instanceof SubtitleColorAccess access) {
             access.chromaticSubtitles$setColor(sound);
@@ -79,6 +85,9 @@ public class SubtitleOverlayMixin {
             SoundInstance sound,
             WeighedSoundEvents soundEvent,
             float range,
+            //? if >=26.4 {
+            boolean soundEngineLoaded,
+            //?}
             CallbackInfo ci
     ) {
         var config = ChromaticSubtitles.getConfig();

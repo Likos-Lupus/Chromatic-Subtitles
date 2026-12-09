@@ -7,11 +7,11 @@ basic-math = "0.6.1"
 
 # Per-Minecraft dependency versions. Stonecutter selects the matching entry in the build scripts.
 cloth-config-v2612 = "26.1.154"
-cloth-config-v263 = "26.3.159"
+cloth-config-v264 = "26.4.162"
 modmenu-v2612 = "18.0.2"
-modmenu-v263 = "21.0.0"
-neoforge-v2612 = "26.1.2.126"
-neoforge-v263 = "26.3.0.102"
+modmenu-v264 = "22.0.0-rc.1"
+neoforge-v2612 = "26.1.2.130"
+neoforge-v264 = "26.4.0.2-beta"
 
 [libraries]
 fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }

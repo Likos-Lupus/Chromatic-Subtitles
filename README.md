@@ -11,8 +11,6 @@ of [Colorful Subtitles](https://github.com/haykam821/Colorful-Subtitles) by hayk
 
 Changes subtitle colors based on their sound category.
 
-The mod supports Fabric and NeoForge on Minecraft 26.1.2 and 26.3.
-
 ## Installation
 
 1. Download Chromatic Subtitles from the project releases page.

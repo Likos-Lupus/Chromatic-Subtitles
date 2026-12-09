@@ -21,16 +21,19 @@ pluginManagement {
 }
 
 plugins {
-    id("dev.kikugie.stonecutter") version providers.gradleProperty("stonecutter_version").get()
+    id("dev.kikugie.stonecutter") version
+            providers.gradleProperty("stonecutter_version").get()
     id("dev.kikugie.loom-back-compat") version
-            providers.gradleProperty("loom_back_compat_version").get() apply false
-    // Declared here (apply false) so loom-back-compat can apply the correct Architectury Loom
-    // variant from a single shared plugin classloader.
+            providers.gradleProperty("loom_back_compat_version").get() apply
+            false
     id("dev.architectury.loom-no-remap") version
-            providers.gradleProperty("architectury_loom_version").get() apply false
+            providers.gradleProperty("architectury_loom_version").get() apply
+            false
     id("dev.architectury.loom-remap") version
-            providers.gradleProperty("architectury_loom_version").get() apply false
-    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+            providers.gradleProperty("architectury_loom_version").get() apply
+            false
+    id("org.gradle.toolchains.foojay-resolver-convention") version
+            "1.0.0"
 }
 
 stonecutter {
@@ -41,9 +44,9 @@ stonecutter {
         }
 
         target("26.1.2")
-        target("26.3")
+        target("26.4")
 
-        vcsVersion = "26.3-fabric"
+        vcsVersion = "26.4-fabric"
     }
 }
 

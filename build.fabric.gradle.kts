@@ -8,23 +8,23 @@ plugins {
     id("dev.kikugie.loom-back-compat")
 }
 
-val modId = providers.gradleProperty("archives_base_name").get()
+val modId = "chromaticsubtitles"
 val modVersion = providers.gradleProperty("mod_version").get()
 val mcVersion = sc.current.version
 val javaVersion = libs.versions.java.get()
 
 val clothConfigVersion = when (mcVersion) {
     "26.1.2" -> libs.versions.cloth.config.v2612.get()
-    "26.3" -> libs.versions.cloth.config.v263.get()
+    "26.4" -> libs.versions.cloth.config.v264.get()
     else -> error("No Cloth Config version configured for Minecraft $mcVersion")
 }
 val modMenuVersion = when (mcVersion) {
     "26.1.2" -> libs.versions.modmenu.v2612.get()
-    "26.3" -> libs.versions.modmenu.v263.get()
+    "26.4" -> libs.versions.modmenu.v264.get()
     else -> error("No Mod Menu version configured for Minecraft $mcVersion")
 }
 
-group = providers.gradleProperty("maven_group").get()
+group = "top.likoslupus"
 version = "$modVersion+$mcVersion"
 base.archivesName.set("$modId-fabric")
 
@@ -75,7 +75,7 @@ dependencies {
 
 loom {
     fabricModJsonPath = rootProject.file("src/fabric/resources/fabric.mod.json")
-    accessWidenerPath = rootProject.file("src/main/resources/chromaticsubtitles.accesswidener")
+    accessWidenerPath = rootProject.file("src/fabric/resources/chromaticsubtitles.accesswidener")
 
     runConfigs.configureEach {
         runDir(rootProject.file("run").path)
